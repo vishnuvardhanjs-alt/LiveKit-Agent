@@ -1,0 +1,7 @@
+{
+    "message": "Error in _tts_inference_task",
+    "level": "ERROR",
+    "name": "livekit.agents",
+    "exc_info": "Traceback (most recent call last):\n  File \"D:\\Docs\\Projects\\AI\\Cloud_AI\\venv\\Lib\\site-packages\\livekit\\agents\\utils\\log.py\", line 16, in async_fn_logs\n    return await fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Docs\\Projects\\AI\\Cloud_AI\\venv\\Lib\\site-packages\\opentelemetry\\util\\_decorator.py\", line 71, in async_wrapper\n    return await func(*args, **kwargs)  # type: ignore\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Docs\\Projects\\AI\\Cloud_AI\\venv\\Lib\\site-packages\\livekit\\agents\\voice\\generation.py\", line 212, in _tts_inference_task\n    async for audio_frame in tts_node:\n    ...<3 lines>...\n        audio_ch.send_nowait(audio_frame)\n  File \"D:\\Docs\\Projects\\AI\\Cloud_AI\\venv\\Lib\\site-packages\\livekit\\agents\\voice\\agent.py\", line 391, in tts_node\n    assert activity.tts is not None, \"tts_node called but no TTS node is available\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: tts_node called but no TTS node is available",
+    "timestamp": "2025-08-29T00:48:13.205242+00:00"
+}
